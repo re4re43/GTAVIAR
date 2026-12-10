@@ -1,0 +1,76 @@
+GTAVIAR — Personal Non-Commercial Use License, Version 1.0
+Copyright (c) 2026 re4re43. All rights reserved except as expressly granted.
+Official repository: https://github.com/re4re43/GTAVIAR
+
+1. Scope
+This license applies only to original, legally protectable contributions to
+GTAVIAR for which re4re43 owns or is authorized to license the relevant rights
+("Covered Material"), including original localization contributions, code,
+documentation, and project-specific modifications, to the extent applicable.
+Third-party material is excluded and remains subject to its own rights and
+license terms. No ownership of the underlying game or third-party components
+is claimed.
+
+2. Permission
+Subject to applicable law, the rights of third parties, and these terms, you
+are granted a non-exclusive, royalty-free, non-transferable license to
+download, install, use, and privately modify the Covered Material solely for
+personal, non-commercial purposes. You may keep personal backup copies and
+share links to the official repository and its official releases.
+
+3. Restrictions
+Except where expressly permitted by applicable law, GitHub's applicable Terms
+of Service, or a separate written authorization from the relevant rights
+holder, you may not:
+(a) redistribute, mirror, re-upload, publish, or otherwise make the Covered
+    Material available to others, in original or modified form, including as
+    ELF files, ZIP archives, patches, or independent release downloads;
+(b) distribute the Covered Material as part of another project or bundle;
+(c) sell, sublicense, monetize, or otherwise commercially exploit the Covered
+    Material;
+(d) remove or falsify copyright or attribution notices, misrepresent the
+    origin of the Covered Material, or claim authorship of another's work.
+
+4. GitHub and third-party rights
+Nothing in this license restricts the rights granted under GitHub's applicable
+Terms of Service, including viewing and forking a public repository as
+permitted by those terms. No additional permission to republish or distribute
+the Covered Material is granted by this license merely because it is publicly
+accessible. GTA VI, its original content, trademarks, and other third-party
+materials remain the property of their respective rights holders. GTAVIAR is
+an unofficial project and is not affiliated with or endorsed by Rockstar Games
+or Take-Two Interactive. This license does not grant any rights in their
+materials or override any applicable third-party licenses or mandatory law.
+
+5. Termination
+Permissions granted by this license terminate upon a material breach of its
+terms, subject to applicable law. Rights independently granted by law,
+third-party licenses, GitHub's Terms of Service, or prior valid permissions
+are not affected. This license does not retroactively revoke prior permissions.
+
+6. Disclaimer
+The Covered Material is provided AS IS, without warranties of any kind, to the
+extent permitted by law. To the extent permitted by law, the rights holder
+is not liable for damages arising from its use or inability to use it.
+
+7. Additional permissions
+For permission to redistribute, publish modified releases, or use the Covered
+Material commercially, contact re4re43 through the official repository.
+All rights not expressly granted are reserved, subject to applicable law.
+
+Arabic summary (for convenience; the English text above is controlling):
+
+ترخيص GTAVIAR للاستخدام الشخصي غير التجاري — الإصدار 1.0
+حقوق النشر © 2026 re4re43. جميع الحقوق محفوظة إلا ما منح صراحة.
+يسمح بتنزيل المواد المشمولة بالترخيص وتثبيتها واستخدامها وتعديلها بصورة خاصة
+للاستخدام الشخصي غير التجاري، والاحتفاظ بنسخ احتياطية شخصية ومشاركة روابط
+المستودع والإصدارات الرسمية.
+لا يسمح بإعادة رفع المواد المشمولة أو توزيعها أو نشر إصدارات مستقلة منها،
+سواء بصورتها الأصلية أو المعدلة، أو دمجها في حزم أخرى أو استغلالها تجاريا،
+أو إزالة إشعارات الحقوق أو تزوير نسبة العمل، إلا بإذن كتابي من صاحب الحق
+أو في الحدود التي يجيزها القانون أو شروط GitHub السارية.
+يقتصر الترخيص على المساهمات الأصلية التي يملك re4re43 حقوقها أو صلاحية
+ترخيصها قانونا، ولا يشمل حقوق Rockstar Games أو Take-Two Interactive أو
+أي طرف ثالث. لا يلغي الترخيص حق إنشاء Fork الذي تمنحه شروط GitHub، ولا
+يسحب الأذونات السابقة الصحيحة بأثر رجعي. المشروع غير رسمي، ويقدم دون
+ضمانات في حدود القانون. يرجى الرجوع إلى النص الإنجليزي الكامل أعلاه.
