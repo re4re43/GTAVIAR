@@ -3,7 +3,6 @@
 <h1 align="center">تعريب GTA VI لجهاز PS5 المعدّل</h1>
 
 <p align="center">
-نسخة <b>PPSA38500</b>
 </p>
 
 <p align="center">
